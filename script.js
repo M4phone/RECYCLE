@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const originalBtnText = submitBtn.innerText;
             
             // 입력 값 가져오기
-            const company = this.querySelector('input[placeholder="예: 폰리사이클"]').value;
+            const company = this.elements.namedItem('company').value;
             const name = this.querySelector('input[placeholder="홍길동"]').value;
             const phone = this.querySelector('input[placeholder="010-0000-0000"]').value;
             const message = this.querySelector('textarea').value;

@@ -1,7 +1,4 @@
-/* 
- * Phone Recycle Premium Theme - Complete Rewrite
- * 2024 Phone Recycle Co., Ltd.
- */
+/* 액정나라 */
 
 /* =========================================
    1. Variables & Reset
@@ -139,32 +136,11 @@ header {
     justify-content: space-between;
 }
 
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    font-weight: 800;
-    font-size: 1.5rem;
-    color: var(--primary-color);
-}
-
-.logo i {
-    color: var(--accent-color);
-    font-size: 1.75rem;
-}
-
-.logo-text {
-    line-height: 1.1;
-    display: flex;
-    flex-direction: column;
-}
-
-.logo-text span {
-    font-size: 0.75rem;
-    font-weight: 600;
-    color: var(--text-muted);
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+.brand-logo {
+    display: block;
+    width: 146px;
+    height: 66px;
+    object-fit: cover;
 }
 
 .header-cta {

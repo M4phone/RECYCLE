@@ -22,6 +22,16 @@
     color: var(--text-main);
 }
 
+.detail .brand-logo {
+    width: 114px;
+    height: 52px;
+}
+
+.detail .meta {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+
 .detail .icon {
     width: 44px;
     height: 44px;
